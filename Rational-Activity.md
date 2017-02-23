@@ -1,5 +1,3 @@
-# Rational Activity
-
 ### Version 1
 
 ```kotlin
